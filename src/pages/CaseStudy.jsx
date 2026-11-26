@@ -32,7 +32,7 @@ function ExecutionItem({ label, title, image, video, poster, wide }) {
             {video ? (
                 <FilmPlayer src={video} poster={poster} title={title} preload="none" className="aspect-video" />
             ) : image ? (
-                <img src={image} alt={title} loading="lazy" className="block w-full aspect-[4/3] object-cover rounded" />
+                <img src={image} alt={title} loading="lazy" className={`block w-full ${wide ? 'aspect-video' : 'aspect-[4/3]'} object-cover rounded`} />
             ) : (
                 <div className={`flex items-center justify-center w-full ${wide ? 'aspect-video' : 'aspect-[4/3]'} rounded border border-dashed border-brand-offwhite/25 text-xs uppercase tracking-widest text-brand-offwhite/40`}>
                     Media coming soon

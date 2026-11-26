@@ -143,8 +143,7 @@ export const projects = [
     accent: 'light-blue',
     discipline: 'Commercial Filmmaking',
     description: 'A late-night food truck commercial celebrating good food, spontaneous adventures, and campus life.',
-    background: '/files/photos/web/700_9651.jpg',
-    heroPosition: 'center 80%', // case study crop: keep the vendors' feet in frame
+    background: '/files/photos/web/late-nights-truck.jpg', // still from the film (1:15)
     preview: null,
     video: 'https://vimeo.com/1249717424', // full film on Vimeo
     caseStudy: {
@@ -180,7 +179,10 @@ export const projects = [
         direction: 'We approached Aplos as a lifestyle brand rather than simply a beverage product. The creative direction centers on the idea that great experiences do not depend on alcohol. Through atmospheric imagery, thoughtful compositions, and lifestyle-driven storytelling, the commercial presents the drink as a natural part of moments worth sharing. The visual approach prioritizes mood, authenticity, and the emotional experience surrounding the product.',
         execution: [
             { label: 'Campaign Film', title: 'Aplos commercial', wide: true },
-            { label: 'Photography', title: 'Campaign stills' },
+            { label: 'Photography', title: 'The full lineup', image: '/files/photos/web/DSC02589.jpg', wide: true },
+            { label: 'Photography', title: 'Tiered set on green', image: '/files/photos/web/DSC02604.jpg' },
+            { label: 'Photography', title: 'Condensation detail', image: '/files/photos/web/DSC02626.jpg' },
+            { label: 'Photography', title: 'Mandora Negroni on green', image: '/files/photos/web/DSC02552.jpg' },
             { label: 'Social', title: 'Social cutdowns' },
         ],
         resultLabel: 'What it explores',
@@ -213,7 +215,6 @@ export const galleryPhotos = [
     { src: '/files/photos/web/DSC02546.jpg', alt: 'Aplos Ume Spritz can lying in front of a Dragon Fruit Martini can' },
     { src: '/files/photos/web/DSC02550.jpg', alt: 'Four Aplos cans arranged on a white turntable' },
     { src: '/files/photos/web/DSC02551.jpg', alt: 'Aplos Mandora Negroni can on a green backdrop' },
-    { src: '/files/photos/web/DSC02552.jpg', alt: 'Aplos Mandora Negroni can from above on green' },
     { src: '/files/photos/web/DSC02556.jpg', alt: 'Aplos Mandora Negroni can lit against teal' },
     { src: '/files/photos/web/DSC02564.jpg', alt: 'Four Aplos flavors stacked two by two on green' },
     { src: '/files/photos/web/DSC02565.jpg', alt: 'Aplos Dragon Fruit Martini can in deep blue shadow' },
@@ -224,17 +225,14 @@ export const galleryPhotos = [
     { src: '/files/photos/web/DSC02576.jpg', alt: 'Aplos Mandora Negroni can stacked on a Chili Margarita can' },
     { src: '/files/photos/web/DSC02578.jpg', alt: 'Aplos Dragon Fruit Martini can stacked on a Chili Margarita can' },
     { src: '/files/photos/web/DSC02580.jpg', alt: 'The full Aplos lineup on white risers' },
-    { src: '/files/photos/web/DSC02589.jpg', alt: 'Four Aplos flavors lined up on white steps' },
     { src: '/files/photos/web/DSC02592.jpg', alt: 'Aplos cans staggered across white shelves' },
     { src: '/files/photos/web/DSC02600.jpg', alt: 'Aplos cans on white risers against a green wall' },
-    { src: '/files/photos/web/DSC02604.jpg', alt: 'Aplos lineup on tiered risers in front of green' },
     { src: '/files/photos/web/DSC02606.jpg', alt: 'Aplos Ume Spritz leading the lineup on a teal set' },
     { src: '/files/photos/web/DSC02609.jpg', alt: 'Chilled Aplos Dragon Fruit Martini can on black' },
     { src: '/files/photos/web/DSC02617.jpg', alt: 'Aplos Dragon Fruit Martini can reflected on a dark surface' },
     { src: '/files/photos/web/DSC02618.jpg', alt: 'Aplos can on a reflective table between green and black backdrops' },
     { src: '/files/photos/web/DSC02622.jpg', alt: 'Condensation on an Aplos Dragon Fruit Martini can' },
     { src: '/files/photos/web/DSC02623.jpg', alt: 'Aplos Dragon Fruit Martini can under a streak of light' },
-    { src: '/files/photos/web/DSC02626.jpg', alt: 'Close-up of a chilled Aplos Dragon Fruit Martini can' },
 ];
 
 export const contactFields = [
